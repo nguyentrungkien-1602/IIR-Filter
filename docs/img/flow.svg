@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 132" width="960" height="132">
+  <style>
+    text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-size:13px;fill:#111}
+    .h{fill:#fff;font-weight:700;font-size:13.5px}
+    .m{font-family:Consolas,"JetBrains Mono",Menlo,monospace;font-size:12px}
+    .t{font-size:10px;font-weight:700}
+    .g{fill:#555}
+  </style>
+  <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#111"/></marker></defs>
+  <rect width="960" height="132" fill="#fff"/>
+  <g stroke="#111" stroke-width="2" fill="none">
+    <line x1="150" y1="66" x2="168" y2="66" marker-end="url(#a)"/>
+    <line x1="310" y1="66" x2="328" y2="66" marker-end="url(#a)"/>
+    <line x1="470" y1="66" x2="488" y2="66" marker-end="url(#a)"/>
+    <line x1="630" y1="66" x2="648" y2="66" marker-end="url(#a)"/>
+    <line x1="790" y1="66" x2="808" y2="66" marker-end="url(#a)"/>
+  </g>
+  <!-- 6 o -->
+  <g>
+    <g transform="translate(10,10)">
+      <rect width="140" height="112" fill="#fff" stroke="#111" stroke-width="2"/>
+      <rect width="140" height="28" fill="#111"/><text x="10" y="19" class="h">1 · Thiết kế</text>
+      <text x="10" y="48" class="m g">MATLAB / Python</text><text x="10" y="67">Butterworth bậc 2</text>
+      <rect y="84" width="140" height="28" fill="#e2eeff" stroke="#111" stroke-width="2"/><text x="10" y="103" class="m">sos, g</text>
+    </g>
+    <g transform="translate(170,10)">
+      <rect width="140" height="112" fill="#fff" stroke="#111" stroke-width="2"/>
+      <rect width="140" height="28" fill="#111"/><text x="10" y="19" class="h">2 · Lõi VHDL</text>
+      <rect x="98" y="5" width="36" height="18" fill="#fff3b3"/><text x="104" y="18" class="t">SỬA</text>
+      <text x="10" y="48" class="m g">viết tay</text><text x="10" y="67">biquad số cố định</text>
+      <rect y="84" width="140" height="28" fill="#e2eeff" stroke="#111" stroke-width="2"/><text x="10" y="103" class="m">iir_core.vhd</text>
+    </g>
+    <g transform="translate(330,10)">
+      <rect width="140" height="112" fill="#fff" stroke="#111" stroke-width="2"/>
+      <rect width="140" height="28" fill="#111"/><text x="10" y="19" class="h">3 · Mô phỏng</text>
+      <rect x="98" y="5" width="36" height="18" fill="#e3f6e8"/><text x="104" y="18" class="t">MỚI</text>
+      <text x="10" y="48" class="m g">GHDL / Vivado</text><text x="10" y="67">so từng bit</text>
+      <rect y="84" width="140" height="28" fill="#e3f6e8" stroke="#111" stroke-width="2"/><text x="10" y="103" class="m">PASS</text>
+    </g>
+    <g transform="translate(490,10)">
+      <rect width="140" height="112" fill="#fff" stroke="#111" stroke-width="2"/>
+      <rect width="140" height="28" fill="#111"/><text x="10" y="19" class="h">4 · Bọc IP</text>
+      <rect x="98" y="5" width="36" height="18" fill="#fff3b3"/><text x="104" y="18" class="t">SỬA</text>
+      <text x="10" y="48" class="m g">Vivado</text><text x="10" y="67">AXI4-Lite, 4 thanh ghi</text>
+      <rect y="84" width="140" height="28" fill="#e2eeff" stroke="#111" stroke-width="2"/><text x="10" y="103" class="m">IIR_v1_0</text>
+    </g>
+    <g transform="translate(650,10)">
+      <rect width="140" height="112" fill="#fff" stroke="#111" stroke-width="2"/>
+      <rect width="140" height="28" fill="#111"/><text x="10" y="19" class="h">5 · Hệ thống</text>
+      <text x="10" y="48" class="m g">Vivado</text><text x="10" y="67">MicroBlaze + UART</text>
+      <rect y="84" width="140" height="28" fill="#e2eeff" stroke="#111" stroke-width="2"/><text x="10" y="103" class="m">.bit + .xsa</text>
+    </g>
+    <g transform="translate(810,10)">
+      <rect width="140" height="112" fill="#fff" stroke="#111" stroke-width="2"/>
+      <rect width="140" height="28" fill="#111"/><text x="10" y="19" class="h">6 · Chạy</text>
+      <rect x="98" y="5" width="36" height="18" fill="#fff3b3"/><text x="104" y="18" class="t">SỬA</text>
+      <text x="10" y="48" class="m g">Vitis + board</text><text x="10" y="67">code C đo độ lợi</text>
+      <rect y="84" width="140" height="28" fill="#e2eeff" stroke="#111" stroke-width="2"/><text x="10" y="103" class="m">UART</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270">
+  <style>
+    text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-size:13px;fill:#111}
+    .b{font-weight:700}
+    .m{font-family:Consolas,"JetBrains Mono",Menlo,monospace;font-size:12.5px}
+    .s{font-size:11.5px;fill:#555}
+    .t{font-size:10px;font-weight:700}
+  </style>
+  <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#111"/></marker></defs>
+  <rect width="960" height="270" fill="#fff"/>
+
+  <!-- CPU, UART, bus -->
+  <g stroke="#111" stroke-width="2">
+    <rect x="10" y="40" width="170" height="64" fill="#f3f3f3"/>
+    <rect x="10" y="166" width="170" height="64" fill="#f3f3f3"/>
+    <line x1="214" y1="14" x2="214" y2="256" stroke-width="6"/>
+    <line x1="180" y1="72" x2="214" y2="72"/>
+    <line x1="180" y1="198" x2="214" y2="198"/>
+    <line x1="214" y1="136" x2="248" y2="136"/>
+  </g>
+  <text x="95" y="68" text-anchor="middle" class="b">MicroBlaze</text>
+  <text x="95" y="88" text-anchor="middle" class="s">chạy code C</text>
+  <text x="95" y="194" text-anchor="middle" class="b">UART Lite</text>
+  <text x="95" y="214" text-anchor="middle" class="s">9600 baud → PC</text>
+  <text x="208" y="132" text-anchor="end" class="s">AXI</text>
+
+  <!-- IP -->
+  <rect x="248" y="8" width="704" height="254" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="262" y="32" class="b">IP IIR_v1_0 · 0x44A00000</text>
+
+  <g stroke="#111" stroke-width="2">
+    <rect x="262" y="48" width="220" height="44" fill="#fff3b3"/>
+    <rect x="262" y="98" width="220" height="44" fill="#fff3b3"/>
+    <rect x="262" y="148" width="220" height="44" fill="#e2eeff"/>
+    <rect x="262" y="198" width="220" height="44" fill="#e2eeff"/>
+  </g>
+  <text x="272" y="68" class="m b">00 CONTROL</text><text x="272" y="84" class="s">ghi · bit 1 = reset</text>
+  <text x="272" y="118" class="m b">04 DATA_IN</text><text x="272" y="134" class="s">ghi · 1 lần ghi = 1 mẫu</text>
+  <text x="272" y="168" class="m b">08 DATA_OUT</text><text x="272" y="184" class="s">đọc · kết quả đã chốt</text>
+  <text x="272" y="218" class="m b">0C STATUS</text><text x="272" y="234" class="s">đọc · bit 0 = done</text>
+
+  <!-- logic moi -->
+  <g stroke="#111" stroke-width="2">
+    <rect x="526" y="132" width="140" height="44" fill="#e3f6e8"/>
+    <rect x="526" y="196" width="140" height="50" fill="#e3f6e8"/>
+    <rect x="740" y="48" width="196" height="198" fill="#fff"/>
+  </g>
+  <rect x="626" y="136" width="36" height="16" fill="#fff" stroke="#111"/><text x="631" y="148" class="t">MỚI</text>
+  <rect x="626" y="200" width="36" height="16" fill="#fff" stroke="#111"/><text x="631" y="212" class="t">MỚI</text>
+  <text x="536" y="152" class="b">Tạo xung</text><text x="536" y="168" class="s">validIn 1 chu kỳ</text>
+  <text x="536" y="216" class="b">Chốt + done</text><text x="536" y="234" class="s">khi validOut = 1</text>
+  <text x="838" y="128" text-anchor="middle" class="b">iir_core</text>
+  <text x="838" y="148" text-anchor="middle" class="s">biquad Direct Form II</text>
+  <text x="838" y="166" text-anchor="middle" class="s">trễ 5 chu kỳ</text>
+
+  <!-- day noi -->
+  <g stroke="#111" stroke-width="1.6" fill="none">
+    <line x1="482" y1="70" x2="738" y2="70" marker-end="url(#a)"/>
+    <line x1="482" y1="112" x2="738" y2="112" marker-end="url(#a)"/>
+    <polyline points="500,112 500,154 524,154" marker-end="url(#a)"/>
+    <line x1="666" y1="154" x2="738" y2="154" marker-end="url(#a)"/>
+    <line x1="740" y1="221" x2="668" y2="221" marker-end="url(#a)"/>
+    <polyline points="526,206 504,206 504,170 484,170" marker-end="url(#a)"/>
+    <line x1="526" y1="232" x2="484" y2="232" marker-end="url(#a)"/>
+  </g>
+  <text x="732" y="64" text-anchor="end" class="m s">reset</text>
+  <text x="732" y="106" text-anchor="end" class="m s">dataIn</text>
+  <text x="732" y="148" text-anchor="end" class="m s">validIn</text>
+  <text x="704" y="214" text-anchor="middle" class="m s">dataOut</text>
+  <text x="704" y="240" text-anchor="middle" class="m s">validOut</text>
+</svg>
