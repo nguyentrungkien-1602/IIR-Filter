@@ -1,0 +1,25 @@
+# Mo phong
+sim/build/
+__pycache__/
+
+# Vivado: thu muc tu sinh lai khi mo iir_system.xpr va build
+vivado/*.cache/
+vivado/*.gen/
+vivado/*.hw/
+vivado/*.ip_user_files/
+vivado/*.runs/
+vivado/*.tmp/
+.Xil/
+*.jou
+*.str
+*.log
+
+# San pham build (tao lai bang Vivado: Generate Bitstream, Export Hardware)
+*.xsa
+*.bit
+*.mmi
+
+# Vitis workspace
+.metadata/
+**/Debug/
+**/Release/
